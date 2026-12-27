@@ -1,8 +1,16 @@
 <!doctype html>
 <html lang="en">
+  <!-- Head Section-->
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WebStudio - Effective Solutions for Your Business</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/modern-normalize/3.0.1/modern-normalize.min.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/modern-normalize/3.0.1/modern-normalize.min.css"
@@ -13,108 +21,221 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
+      href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
       href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="./css/main.css" />
-    <script src="./js/modal.js" defer></script>
-    <title>Моя сторінка</title>
   </head>
   <body>
-    <header class="header-section" id="header">
-      <div class="header-container container">
-        <a href="./index.html" class="header-logo"
-          >Web<span class="header-logo-part">Studio</span></a
-        >
-
-        <nav class="header-nav">
-          <ul class="header-nav-list">
-            <li class="header-list-item">
-              <a href="#features" class="header-list-link is_active"
-                >Features</a
-              >
+    <!-- Header section-->
+    <header class="header-page">
+      <div class="container header-container">
+        <nav class="nav-header">
+          <a class="header-logo logo" href="./index.html">
+            Web<span class="logo-part">Studio</span>
+          </a>
+          <ul class="nav-list">
+            <li class="nav-item">
+              <a class="nav-link active" href="./index.html">Studio</a>
             </li>
-            <li class="header-list-item">
-              <a href="#team" class="header-list-link">Team</a>
+            <li class="nav-item">
+              <a class="nav-link" href="">Portfolio</a>
             </li>
-            <li class="header-list-item">
-              <a href="#portfolio" class="header-list-link">Portfolio</a>
+            <li class="nav-item">
+              <a class="nav-link" href="">Contacts</a>
             </li>
           </ul>
         </nav>
-        <address class="header-adress">
-          <ul class="header-adress-list">
-            <li class="header-adress-item">
-              <a href="mailto:info@devstudio.com" class="header-adress-link"
+        <address class="contacts">
+          <ul class="contacts-list">
+            <li class="contacts-item">
+              <a class="contacts-link" href="mailto:info@devstudio.com"
                 >info@devstudio.com</a
               >
             </li>
-            <li class="header-adress-item">
-              <a href="tel:+110001111111" class="header-adress-link"
+            <li class="contacts-item">
+              <a class="contacts-link" href="tel:+110001111111"
                 >+11 (000) 111-11-11</a
               >
             </li>
           </ul>
         </address>
+
+        <button type="button" data-menu-open class="stics-button">
+          <svg class="icon-menu-stics" width="24" height="24">
+            <use href="./images/icons.svg#icon-stics-icon"></use>
+          </svg>
+        </button>
+
+        <div data-menu class="mobile-menu">
+          <div class="mobile-menu-container container">
+            <button class="close-button" data-menu-close type="button">
+              <svg class="close-icon" width="8" height="8">
+                <use href="./images/icons.svg#icon-close-black-18dp-2-1"></use>
+              </svg>
+            </button>
+            <nav class="nav-menu-mobile">
+              <ul class="nav-list-mobile">
+                <li class="nav-item-mobile">
+                  <a class="nav-link-mobile active" href="./index.html"
+                    >Studio</a
+                  >
+                </li>
+                <li class="nav-item-mobile">
+                  <a class="nav-link-mobile" href="">Portfolio</a>
+                </li>
+                <li class="nav-item-mobile">
+                  <a class="nav-link-mobile" href="">Contacts</a>
+                </li>
+              </ul>
+            </nav>
+
+            <address class="contacts-mobile">
+              <ul class="contacts-list-mobile">
+                <li class="contacts-item-mobile">
+                  <a
+                    class="contacts-link-mobile active"
+                    href="tel:+110001111111"
+                    >+11 (000) 111-11-11</a
+                  >
+                </li>
+
+                <li class="contacts-item-mobile">
+                  <a
+                    class="contacts-link-mobile"
+                    href="mailto:info@devstudio.com"
+                    >info@devstudio.com</a
+                  >
+                </li>
+              </ul>
+            </address>
+            <div class="social-media-container-mobile">
+              <ul class="social-media-list-mobile">
+                <li class="social-media-logo-list-item-mobile">
+                  <a
+                    class="social-media-link-mobile"
+                    href="https://www.instagram.com"
+                  >
+                    <svg
+                      class="social-media-logo-mobile"
+                      width="24"
+                      height="24"
+                    >
+                      <use href="./images/icons.svg#icon-instagram-2"></use>
+                    </svg>
+                  </a>
+                </li>
+                <li class="social-media-logo-list-item-mobile">
+                  <a
+                    class="social-media-link-mobile"
+                    href="//x.com/i/flow/login?input_flow_data=%7B%22requested_variant%22%3A%22eyJteCI6IjIifQ%3D%3D%22%7D"
+                  >
+                    <svg
+                      class="social-media-logo-mobile"
+                      width="24"
+                      height="24"
+                    >
+                      <use href="./images/icons.svg#icon-twitter-1"></use>
+                    </svg>
+                  </a>
+                </li>
+                <li class="social-media-logo-list-item-mobile">
+                  <a
+                    class="social-media-link-mobile"
+                    href="https://www.facebook.com/login/"
+                  >
+                    <svg
+                      class="social-media-logo-mobile"
+                      width="24"
+                      height="24"
+                    >
+                      <use href="./images/icons.svg#icon-facebook-1"></use>
+                    </svg>
+                  </a>
+                </li>
+                <li class="social-media-logo-list-item-mobile">
+                  <a
+                    class="social-media-link-mobile"
+                    href="https://www.linkedin.com/login"
+                  >
+                    <svg
+                      class="social-media-logo-mobile"
+                      width="24"
+                      height="24"
+                    >
+                      <use href="./images/icons.svg#icon-linkedin-1"></use>
+                    </svg>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
       </div>
     </header>
     <main>
-      <section id="hero" class="hero-section">
+      <!-- Hero Section-->
+      <section class="hero-section">
         <div class="hero-container container">
-          <h1 class="hero-title">Effective Solutions for Your Business</h1>
-          <button type="button" class="hero-button" data-modal-open>
+          <h1 class="main-title">Effective Solutions for Your Business</h1>
+          <button data-modal-open class="button" type="button">
             Order Service
           </button>
         </div>
       </section>
-      <section id="features" class="features-section">
-        <div class="feature-container container">
-          <h2 class="features-title sr-only">Our Features</h2>
-          <ul class="features-list">
-            <li class="features-item">
-              <div class="features-icon-wrapper">
-                <svg class="features-icon" width="64" height="64">
+
+      <!-- Business strategy section -->
+      <section class="bs-section">
+        <div class="bs-container container">
+          <h2 class="visually-hidden">Business Strategy</h2>
+          <ul class="bs-list">
+            <li class="bs-item">
+              <div class="bs-logo-container">
+                <svg class="team-logo-socials" width="64" height="64">
                   <use href="./images/icons.svg#icon-antenna-1"></use>
                 </svg>
               </div>
-              <h3 class="features-item-title">Strategy</h3>
-              <p class="features-item-subtitle">
+              <h3 class="strategy-title">Strategy</h3>
+              <p class="bs-paragraph">
                 Our goal is to identify the business problem to walk away with
                 the perfect and creative solution.
               </p>
             </li>
-            <li class="features-item">
-              <div class="features-icon-wrapper">
-                <svg class="features-icon" width="64" height="64">
+            <li class="bs-item">
+              <div class="bs-logo-container">
+                <svg class="team-logo-socials" width="64" height="64">
                   <use href="./images/icons.svg#icon-clock-1"></use>
                 </svg>
               </div>
-              <h3 class="features-item-title">Punctuality</h3>
-              <p class="features-item-subtitle">
+              <h3 class="strategy-title">Punctuality</h3>
+              <p class="bs-paragraph">
                 Bring the key message to the brand's audience for the best price
                 within the shortest possible time.
               </p>
             </li>
-            <li class="features-item">
-              <div class="features-icon-wrapper">
-                <svg class="features-icon" width="64" height="64">
+            <li class="bs-item">
+              <div class="bs-logo-container">
+                <svg class="team-logo-socials" width="64" height="64">
                   <use href="./images/icons.svg#icon-diagram-1"></use>
                 </svg>
               </div>
-              <h3 class="features-item-title">Diligence</h3>
-              <p class="features-item-subtitle">
-                Research and confirm brands with the strongest digital growth
-                opportunities and minimize risk.
+              <h3 class="strategy-title">Diligence</h3>
+              <p class="bs-paragraph">
+                Research and confirm brands that present the strongest digital
+                growth opportunities and minimize risk.
               </p>
             </li>
-            <li class="features-item">
-              <div class="features-icon-wrapper">
-                <svg class="features-icon" width="64" height="64">
+            <li class="bs-item">
+              <div class="bs-logo-container">
+                <svg class="team-logo-socials" width="64" height="64">
                   <use href="./images/icons.svg#icon-astronaut-1"></use>
                 </svg>
               </div>
-              <h3 class="features-item-title">Technologies</h3>
-              <p class="features-item-subtitle">
+              <h3 class="strategy-title">Technologies</h3>
+              <p class="bs-paragraph">
                 Design practice focused on digital experiences. We bring forth a
                 deep passion for problem-solving.
               </p>
@@ -122,52 +243,65 @@
           </ul>
         </div>
       </section>
-      <section id="team" class="team-section">
-        <div class="team-container container">
+
+      <!-- Team section -->
+      <section class="team-part">
+        <div class="container">
           <h2 class="team-title">Our Team</h2>
           <ul class="team-list">
-            <li class="team-item">
+            <li class="team-members">
               <img
-                src="./images/team-1.jpg"
-                alt="Mark Guerrero"
+                class="img-picture-team"
+                srcset="
+                  ./images/team/img1-@1x.jpg 1x,
+                  ./images/team/img1-@2x.jpg 2x
+                "
+                src="./images/team/img1-@1x.jpg"
+                alt="team member 1"
                 width="264"
                 height="260"
-                class="team-img"
               />
-              <div class="team-item-container">
-                <h3 class="team-item-title">Mark Guerrero</h3>
-                <p class="team-subtitle">Product Designer</p>
-                <ul class="team-social-list">
-                  <li class="team-social-item">
+
+              <div class="team-member-card">
+                <h3 class="member-name">Mark Guerrero</h3>
+                <p class="team-paragraf">Product Designer</p>
+                <ul class="social-media-list-ts">
+                  <li class="social-media-logo-item">
                     <a
-                      href="https://www.instagram.com/?hl=uk"
-                      class="team-social-link"
+                      class="social-media-link-ts"
+                      href="https://www.instagram.com"
                     >
-                      <svg class="team-social-icon" width="16" height="16">
+                      <svg class="social-media-logo-ts" width="16" height="16">
                         <use href="./images/icons.svg#icon-instagram-2"></use>
                       </svg>
                     </a>
                   </li>
-                  <li class="team-social-item">
-                    <a href="https://x.com" class="team-social-link">
-                      <svg class="team-social-icon" width="16" height="16">
+                  <li class="social-media-logo-item">
+                    <a
+                      class="social-media-link-ts"
+                      href="https://x.com/i/flow/login?input_flow_data=%7B%22requested_variant%22%3A%22eyJteCI6IjIifQ%3D%3D%22%7D"
+                    >
+                      <svg class="social-media-logo-ts" width="16" height="16">
                         <use href="./images/icons.svg#icon-twitter-1"></use>
                       </svg>
                     </a>
                   </li>
-                  <li class="team-social-item">
+                  <li class="social-media-logo-item">
                     <a
-                      href="https://www.facebook.com/"
-                      class="team-social-link"
+                      class="social-media-link-ts"
+                      href="https://www.facebook.com/login/"
                     >
-                      <svg class="team-social-icon" width="16" height="16">
+                      <svg class="social-media-logo-ts" width="16" height="16">
                         <use href="./images/icons.svg#icon-facebook-1"></use>
                       </svg>
                     </a>
                   </li>
-                  <li class="team-social-item">
-                    <a href="https://www.linkedin.com" class="team-social-link">
-                      <svg class="team-social-icon" width="16" height="16">
+                  <li class="social-media-logo-item">
+                    <a
+                      class="social-media-link-ts"
+                      href="https://www.linkedin.com/login"
+                    >
+                      <svg class="social-media-logo-ts" width="16" height="16">
                         <use href="./images/icons.svg#icon-linkedin-1"></use>
                       </svg>
                     </a>
@@ -175,48 +309,60 @@
                 </ul>
               </div>
             </li>
-            <li class="team-item">
+
+            <li class="team-members">
               <img
-                src="./images/team-2.jpg"
-                alt="Tom Ford"
+                class="img-picture-team"
+                srcset="
+                  ./images/team/img2-@1x.jpg 1x,
+                  ./images/team/img2-@2x.jpg 2x
+                "
+                src="./images/team/img2-@1x.jpg"
+                alt="team member 2"
                 width="264"
                 height="260"
-                class="team-img"
               />
-              <div class="team-item-container">
-                <h3 class="team-item-title">Tom Ford</h3>
-                <p class="team-subtitle">Frontend Developer</p>
-                <ul class="team-social-list">
-                  <li class="team-social-item">
+
+              <div class="team-member-card">
+                <h3 class="member-name">Tom Ford</h3>
+                <p class="team-paragraf">Frontend Developer</p>
+                <ul class="social-media-list-ts">
+                  <li class="social-media-logo-item">
                     <a
-                      href="https://www.instagram.com/?hl=uk"
-                      class="team-social-link"
+                      class="social-media-link-ts"
+                      href="https://www.instagram.com"
                     >
-                      <svg class="team-social-icon" width="16" height="16">
+                      <svg class="social-media-logo-ts" width="16" height="16">
                         <use href="./images/icons.svg#icon-instagram-2"></use>
                       </svg>
                     </a>
                   </li>
-                  <li class="team-social-item">
-                    <a href="https://x.com" class="team-social-link">
-                      <svg class="team-social-icon" width="16" height="16">
+                  <li class="social-media-logo-item">
+                    <a
+                      class="social-media-link-ts"
+                      href="https://x.com/i/flow/login?input_flow_data=%7B%22requested_variant%22%3A%22eyJteCI6IjIifQ%3D%3D%22%7D"
+                    >
+                      <svg class="social-media-logo-ts" width="16" height="16">
                         <use href="./images/icons.svg#icon-twitter-1"></use>
                       </svg>
                     </a>
                   </li>
-                  <li class="team-social-item">
+                  <li class="social-media-logo-item">
                     <a
-                      href="https://www.facebook.com/"
-                      class="team-social-link"
+                      class="social-media-link-ts"
+                      href="https://www.facebook.com/login/"
                     >
-                      <svg class="team-social-icon" width="16" height="16">
+                      <svg class="social-media-logo-ts" width="16" height="16">
                         <use href="./images/icons.svg#icon-facebook-1"></use>
                       </svg>
                     </a>
                   </li>
-                  <li class="team-social-item">
-                    <a href="https://www.linkedin.com" class="team-social-link">
-                      <svg class="team-social-icon" width="16" height="16">
+                  <li class="social-media-logo-item">
+                    <a
+                      class="social-media-link-ts"
+                      href="https://www.linkedin.com/login"
+                    >
+                      <svg class="social-media-logo-ts" width="16" height="16">
                         <use href="./images/icons.svg#icon-linkedin-1"></use>
                       </svg>
                     </a>
@@ -224,48 +370,60 @@
                 </ul>
               </div>
             </li>
-            <li class="team-item">
+
+            <li class="team-members">
               <img
-                src="./images/team-3.jpg"
-                alt="Camila Garcia"
+                class="img-picture-team"
+                srcset="
+                  ./images/team/img3-@1x.jpg 1x,
+                  ./images/team/img3-@2x.jpg 2x
+                "
+                src="./images/team/img3-@1x.jpg"
+                alt="team member 3"
                 width="264"
                 height="260"
-                class="team-img"
               />
-              <div class="team-item-container">
-                <h3 class="team-item-title">Camila Garcia</h3>
-                <p class="team-subtitle">Marketing</p>
-                <ul class="team-social-list">
-                  <li class="team-social-item">
+
+              <div class="team-member-card">
+                <h3 class="member-name">Camila Garcia</h3>
+                <p class="team-paragraf">Marketing</p>
+                <ul class="social-media-list-ts">
+                  <li class="social-media-logo-item">
                     <a
-                      href="https://www.instagram.com/?hl=uk"
-                      class="team-social-link"
+                      class="social-media-link-ts"
+                      href="https://www.instagram.com"
                     >
-                      <svg class="team-social-icon" width="16" height="16">
+                      <svg class="social-media-logo-ts" width="16" height="16">
                         <use href="./images/icons.svg#icon-instagram-2"></use>
                       </svg>
                     </a>
                   </li>
-                  <li class="team-social-item">
-                    <a href="https://x.com" class="team-social-link">
-                      <svg class="team-social-icon" width="16" height="16">
+                  <li class="social-media-logo-item">
+                    <a
+                      class="social-media-link-ts"
+                      href="https://x.com/i/flow/login?input_flow_data=%7B%22requested_variant%22%3A%22eyJteCI6IjIifQ%3D%3D%22%7D"
+                    >
+                      <svg class="social-media-logo-ts" width="16" height="16">
                         <use href="./images/icons.svg#icon-twitter-1"></use>
                       </svg>
                     </a>
                   </li>
-                  <li class="team-social-item">
+                  <li class="social-media-logo-item">
                     <a
-                      href="https://www.facebook.com/"
-                      class="team-social-link"
+                      class="social-media-link-ts"
+                      href="https://www.facebook.com/login/"
                     >
-                      <svg class="team-social-icon" width="16" height="16">
+                      <svg class="social-media-logo-ts" width="16" height="16">
                         <use href="./images/icons.svg#icon-facebook-1"></use>
                       </svg>
                     </a>
                   </li>
-                  <li class="team-social-item">
-                    <a href="https://www.linkedin.com" class="team-social-link">
-                      <svg class="team-social-icon" width="16" height="16">
+                  <li class="social-media-logo-item">
+                    <a
+                      class="social-media-link-ts"
+                      href="https://www.linkedin.com/login"
+                    >
+                      <svg class="social-media-logo-ts" width="16" height="16">
                         <use href="./images/icons.svg#icon-linkedin-1"></use>
                       </svg>
                     </a>
@@ -273,48 +431,60 @@
                 </ul>
               </div>
             </li>
-            <li class="team-item">
+
+            <li class="team-members">
               <img
-                src="./images/team-4.jpg"
-                alt="Daniel Wilson"
+                class="img-picture-team"
+                srcset="
+                  ./images/team/img4-@1x.jpg 1x,
+                  ./images/team/img4-@2x.jpg 2x
+                "
+                src="./images/team/img4-@1x.jpg"
+                alt="team member 4"
                 width="264"
                 height="260"
-                class="team-img"
               />
-              <div class="team-item-container">
-                <h3 class="team-item-title">Daniel Wilson</h3>
-                <p class="team-subtitle">UI Designer</p>
-                <ul class="team-social-list">
-                  <li class="team-social-item">
+
+              <div class="team-member-card">
+                <h3 class="member-name">Daniel Wilson</h3>
+                <p class="team-paragraf">UI Designer</p>
+                <ul class="social-media-list-ts">
+                  <li class="social-media-logo-item">
                     <a
-                      href="https://www.instagram.com/?hl=uk"
-                      class="team-social-link"
+                      class="social-media-link-ts"
+                      href="https://www.instagram.com"
                     >
-                      <svg class="team-social-icon" width="16" height="16">
+                      <svg class="social-media-logo-ts" width="16" height="16">
                         <use href="./images/icons.svg#icon-instagram-2"></use>
                       </svg>
                     </a>
                   </li>
-                  <li class="team-social-item">
-                    <a href="https://x.com" class="team-social-link">
-                      <svg class="team-social-icon" width="16" height="16">
+                  <li class="social-media-logo-item">
+                    <a
+                      class="social-media-link-ts"
+                      href="https://x.com/i/flow/login?input_flow_data=%7B%22requested_variant%22%3A%22eyJteCI6IjIifQ%3D%3D%22%7D"
+                    >
+                      <svg class="social-media-logo-ts" width="16" height="16">
                         <use href="./images/icons.svg#icon-twitter-1"></use>
                       </svg>
                     </a>
                   </li>
-                  <li class="team-social-item">
+                  <li class="social-media-logo-item">
                     <a
-                      href="https://www.facebook.com/"
-                      class="team-social-link"
+                      class="social-media-link-ts"
+                      href="https://www.facebook.com/login/"
                     >
-                      <svg class="team-social-icon" width="16" height="16">
+                      <svg class="social-media-logo-ts" width="16" height="16">
                         <use href="./images/icons.svg#icon-facebook-1"></use>
                       </svg>
                     </a>
                   </li>
-                  <li class="team-social-item">
-                    <a href="https://www.linkedin.com" class="team-social-link">
-                      <svg class="team-social-icon" width="16" height="16">
+                  <li class="social-media-logo-item">
+                    <a
+                      class="social-media-link-ts"
+                      href="https://www.linkedin.com/login"
+                    >
+                      <svg class="social-media-logo-ts" width="16" height="16">
                         <use href="./images/icons.svg#icon-linkedin-1"></use>
                       </svg>
                     </a>
@@ -325,139 +495,147 @@
           </ul>
         </div>
       </section>
-      <section id="portfolio" class="portfolio-section">
+
+      <!-- Portfolio section -->
+      <section class="portfolio-section">
         <div class="portfolio-container container">
           <h2 class="portfolio-title">Our Portfolio</h2>
           <ul class="portfolio-list">
-            <li class="portfolio-item">
-              <div class="img-wrapper">
+            <li class="portfolio-widget">
+              <div class="content-wrapper">
                 <img
-                  src="./images/portfolio-1.jpg"
-                  alt="our portfolio image"
-                  class="portfolio-img"
+                  class="img-picture-portfolio"
+                  srcset="
+                    ./images/portfolio/img-port-1@1.jpg 1x,
+                    ./images/portfolio/img-port-1@2.jpg 2x
+                  "
+                  src="./images/portfolio/img-port-1@1.jpg"
+                  alt="Banking App"
                   width="360"
-                  height="300"
                 />
-                <div class="port-flowup-cont">
-                  <p class="port-flowup-text">
-                    14 Stylish and User-Friendly App Design Concepts · Task
-                    Manager App · Calorie Tracker App · Exotic Fruit Ecommerce
-                    App · Cloud Storage App
-                  </p>
-                </div>
+                <p class="overlay-title">
+                  14 Stylish and User-Friendly App Design Concepts · Task
+                  Manager App · Calorie Tracker App · Exotic Fruit Ecommerce App
+                  · Cloud Storage App
+                </p>
               </div>
-              <div class="portfolio-list-container">
-                <h3 class="portfolio-list-title">Banking App</h3>
+              <div class="portfolio-list-card">
+                <h3 class="portfolio-line">Banking App</h3>
                 <p class="portfolio-subtitle">App</p>
               </div>
             </li>
-            <li class="portfolio-item">
-              <div class="img-wrapper">
+            <li class="portfolio-widget">
+              <div class="content-wrapper">
                 <img
-                  src="./images/portfolio-2.jpg"
-                  alt="our portfolio image"
-                  class="portfolio-img"
+                  class="img-picture-portfolio"
+                  srcset="
+                    ./images/portfolio/img-port-2@1.jpg 1x,
+                    ./images/portfolio/img-port-2@2.jpg 2x
+                  "
+                  src="./images/portfolio/img-port-2@1.jpg"
+                  alt="Cashless Payment"
                   width="360"
-                  height="300"
                 />
-                <div class="port-flowup-cont">
-                  <p class="port-flowup-text">
-                    14 Stylish and User-Friendly App Design Concepts · Task
-                    Manager App · Calorie Tracker App · Exotic Fruit Ecommerce
-                    App · Cloud Storage App
-                  </p>
-                </div>
+                <p class="overlay-title">
+                  14 Stylish and User-Friendly App Design Concepts · Task
+                  Manager App · Calorie Tracker App · Exotic Fruit Ecommerce App
+                  · Cloud Storage App
+                </p>
               </div>
-              <div class="portfolio-list-container">
-                <h3 class="portfolio-list-title">Cashless Payment</h3>
+              <div class="portfolio-list-card">
+                <h3 class="portfolio-line">Cashless Payment</h3>
                 <p class="portfolio-subtitle">Marketing</p>
               </div>
             </li>
-            <li class="portfolio-item">
-              <div class="img-wrapper">
+            <li class="portfolio-widget">
+              <div class="content-wrapper">
                 <img
-                  src="./images/portfolio-3.jpg"
-                  alt="our portfolio image"
-                  class="portfolio-img"
+                  class="img-picture-portfolio"
+                  srcset="
+                    ./images/portfolio/img-port-3@1.jpg 1x,
+                    ./images/portfolio/img-port-3@2.jpg 2x
+                  "
+                  src="./images/portfolio/img-port-3@1.jpg"
+                  alt="Meditation App"
                   width="360"
-                  height="300"
                 />
-                <div class="port-flowup-cont">
-                  <p class="port-flowup-text">
-                    14 Stylish and User-Friendly App Design Concepts · Task
-                    Manager App · Calorie Tracker App · Exotic Fruit Ecommerce
-                    App · Cloud Storage App
-                  </p>
-                </div>
+                <p class="overlay-title">
+                  14 Stylish and User-Friendly App Design Concepts · Task
+                  Manager App · Calorie Tracker App · Exotic Fruit Ecommerce App
+                  · Cloud Storage App
+                </p>
               </div>
-              <div class="portfolio-list-container">
-                <h3 class="portfolio-list-title">Meditation App</h3>
+              <div class="portfolio-list-card">
+                <h3 class="portfolio-line">Meditation App</h3>
                 <p class="portfolio-subtitle">App</p>
               </div>
             </li>
-            <li class="portfolio-item">
-              <div class="img-wrapper">
+            <li class="portfolio-widget">
+              <div class="content-wrapper">
                 <img
-                  src="./images/portfolio-4.jpg"
-                  alt="our portfolio image"
-                  class="portfolio-img"
+                  class="img-picture-portfolio"
+                  srcset="
+                    ./images/portfolio/img-port-4@1.jpg 1x,
+                    ./images/portfolio/img-port-4@2.jpg 2x
+                  "
+                  src="./images/portfolio/img-port-4@1.jpg"
+                  alt="Taxi Service"
                   width="360"
-                  height="300"
                 />
-                <div class="port-flowup-cont">
-                  <p class="port-flowup-text">
-                    14 Stylish and User-Friendly App Design Concepts · Task
-                    Manager App · Calorie Tracker App · Exotic Fruit Ecommerce
-                    App · Cloud Storage App
-                  </p>
-                </div>
+                <p class="overlay-title">
+                  14 Stylish and User-Friendly App Design Concepts · Task
+                  Manager App · Calorie Tracker App · Exotic Fruit Ecommerce App
+                  · Cloud Storage App
+                </p>
               </div>
-              <div class="portfolio-list-container">
-                <h3 class="portfolio-list-title">Taxi Service</h3>
+              <div class="portfolio-list-card">
+                <h3 class="portfolio-line">Taxi Service</h3>
                 <p class="portfolio-subtitle">Marketing</p>
               </div>
             </li>
-            <li class="portfolio-item">
-              <div class="img-wrapper">
+            <li class="portfolio-widget">
+              <div class="content-wrapper">
                 <img
-                  src="./images/portfolio-5.jpg"
-                  alt="our portfolio image"
-                  class="portfolio-img"
+                  class="img-picture-portfolio"
+                  srcset="
+                    ./images/portfolio/img-port-5@1.jpg 1x,
+                    ./images/portfolio/img-port-5@2.jpg 2x
+                  "
+                  src="./images/portfolio/img-port-5@1.jpg"
+                  alt="Screen Illustrations"
                   width="360"
-                  height="300"
                 />
-                <div class="port-flowup-cont">
-                  <p class="port-flowup-text">
-                    14 Stylish and User-Friendly App Design Concepts · Task
-                    Manager App · Calorie Tracker App · Exotic Fruit Ecommerce
-                    App · Cloud Storage App
-                  </p>
-                </div>
+                <p class="overlay-title">
+                  14 Stylish and User-Friendly App Design Concepts · Task
+                  Manager App · Calorie Tracker App · Exotic Fruit Ecommerce App
+                  · Cloud Storage App
+                </p>
               </div>
-              <div class="portfolio-list-container">
-                <h3 class="portfolio-list-title">Screen Illustrations</h3>
+              <div class="portfolio-list-card">
+                <h3 class="portfolio-line">Screen Illustrations</h3>
                 <p class="portfolio-subtitle">Design</p>
               </div>
             </li>
-            <li class="portfolio-item">
-              <div class="img-wrapper">
+            <li class="portfolio-widget">
+              <div class="content-wrapper">
                 <img
-                  src="./images/portfolio-6.jpg"
-                  alt="our portfolio image"
-                  class="portfolio-img"
+                  class="img-picture-portfolio"
+                  srcset="
+                    ./images/portfolio/img-port-6@1.jpg 1x,
+                    ./images/portfolio/img-port-6@2.jpg 2x
+                  "
+                  src="./images/portfolio/img-port-6@1.jpg"
+                  alt="Online Courses"
                   width="360"
-                  height="300"
                 />
-                <div class="port-flowup-cont">
-                  <p class="port-flowup-text">
-                    14 Stylish and User-Friendly App Design Concepts · Task
-                    Manager App · Calorie Tracker App · Exotic Fruit Ecommerce
-                    App · Cloud Storage App
-                  </p>
-                </div>
+                <p class="overlay-title">
+                  14 Stylish and User-Friendly App Design Concepts · Task
+                  Manager App · Calorie Tracker App · Exotic Fruit Ecommerce App
+                  · Cloud Storage App
+                </p>
               </div>
-              <div class="portfolio-list-container">
-                <h3 class="portfolio-list-title">Online Courses</h3>
+              <div class="portfolio-list-card">
+                <h3 class="portfolio-line">Online Courses</h3>
                 <p class="portfolio-subtitle">Marketing</p>
               </div>
             </li>
@@ -466,47 +644,54 @@
       </section>
     </main>
 
-    <footer id="footer" class="footer-section">
-      <div class="footer-container container">
-        <div class="footer-first-cont">
-          <a href="./index.html" class="footer-logo"
-            >Web<span class="footer-logo-part">Studio</span></a
-          >
-          <p class="footer-subtitle">
+    <!-- Footer Section -->
+    <footer class="footer-page">
+      <div class="main-footer-container container">
+        <div class="footer-container">
+          <a class="footer-logo logo" href="./index.html">
+            Web<span class="logo-part">Studio</span>
+          </a>
+          <p class="paragraph-text">
             Increase the flow of customers and sales for your business with
             digital marketing & growth solutions.
           </p>
         </div>
-        <div class="footer-second-cont">
-          <p class="footer-soc-title">Social media</p>
-          <ul class="team-social-list">
-            <li class="team-social-item">
-              <a
-                href="https://www.instagram.com/?hl=uk"
-                class="team-social-link"
-              >
-                <svg class="team-social-icon" width="24" height="24">
+        <div class="social-media-container">
+          <p class="social-media-title">Social media</p>
+          <ul class="social-media-list">
+            <li class="social-media-logo-list-item">
+              <a class="social-media-link" href="https://www.instagram.com">
+                <svg class="social-media-logo" width="24" height="24">
                   <use href="./images/icons.svg#icon-instagram-2"></use>
                 </svg>
               </a>
             </li>
-            <li class="team-social-item">
-              <a href="https://x.com" class="team-social-link">
-                <svg class="team-social-icon" width="24" height="24">
+            <li class="social-media-logo-list-item">
+              <a
+                class="social-media-link"
+                href="//x.com/i/flow/login?input_flow_data=%7B%22requested_variant%22%3A%22eyJteCI6IjIifQ%3D%3D%22%7D"
+              >
+                <svg class="social-media-logo" width="24" height="24">
                   <use href="./images/icons.svg#icon-twitter-1"></use>
                 </svg>
               </a>
             </li>
-            <li class="team-social-item">
-              <a href="https://www.facebook.com/" class="team-social-link">
-                <svg class="team-social-icon" width="24" height="24">
+            <li class="social-media-logo-list-item">
+              <a
+                class="social-media-link"
+                href="https://www.facebook.com/login/"
+              >
+                <svg class="social-media-logo" width="24" height="24">
                   <use href="./images/icons.svg#icon-facebook-1"></use>
                 </svg>
               </a>
             </li>
-            <li class="team-social-item">
-              <a href="https://www.linkedin.com" class="team-social-link">
-                <svg class="team-social-icon" width="24" height="24">
+            <li class="social-media-logo-list-item">
+              <a
+                class="social-media-link"
+                href="https://www.linkedin.com/login"
+              >
+                <svg class="social-media-logo" width="24" height="24">
                   <use href="./images/icons.svg#icon-linkedin-1"></use>
                 </svg>
               </a>
@@ -536,28 +721,15 @@
       </div>
     </footer>
 
-    <div class="backdrop" id="modal" data-modal>
-      <div
-        class="modal"
-        role="dialog"
-        aria-modal="true"
-        aria-labelledby="modal-title"
-      >
-        <button
-          class="close-button"
-          type="button"
-          data-modal-close
-          aria-label="Close dialog"
-        >
+    <!-- Modal window section -->
+    <div data-modal class="backdrop">
+      <div class="modal">
+        <button data-modal-close class="close-button" type="button">
           <svg class="close-icon" width="8" height="8">
             <use href="./images/icons.svg#icon-close-black-18dp-2-1"></use>
           </svg>
         </button>
-
-        <p class="modal-title" id="modal-title">
-          Leave your contacts and we will call you back
-        </p>
-
+        <p class="modal-title">Leave your contacts and we will call you back</p>
         <form class="modal-form" name="review">
           <div class="input-container">
             <label class="label-item" for="user-name">Name</label>
@@ -626,17 +798,19 @@
               id="user-privacy"
               required
             />
-            <label class="agreement-title" for="user-privacy">
+            <label class="agreement-label" for="user-privacy">
               <span class="checkbox-form">
                 <svg class="checkbox-icon" width="10" height="8">
                   <use href="./images/icons.svg#icon-Vector-pin"></use>
                 </svg>
               </span>
-              I accept the terms and conditions of the
-              <a
-                class="pp-link"
-                href="https://www.termsfeed.com/public/uploads/2021/12/sample-privacy-policy-template.pdf"
-                >Privacy Policy</a
+              <span class="agreement-title"
+                >I accept the terms and conditions of the
+                <a
+                  class="pp-link"
+                  href="https://www.termsfeed.com/public/uploads/2021/12/sample-privacy-policy-template.pdf"
+                  >Privacy Policy</a
+                ></span
               >
             </label>
           </div>
@@ -644,5 +818,7 @@
         </form>
       </div>
     </div>
+    <script src="./js/modal.js"></script>
+    <script src="./js/menu.js"></script>
   </body>
 </html>
