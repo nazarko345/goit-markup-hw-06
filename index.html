@@ -4,13 +4,6 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>WebStudio - Effective Solutions for Your Business</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/modern-normalize/3.0.1/modern-normalize.min.css"
-    />
-    <link rel="stylesheet" href="css/main.css" />
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/modern-normalize/3.0.1/modern-normalize.min.css"
@@ -21,13 +14,11 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
-      rel="stylesheet"
-    />
-    <link
       href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap"
       rel="stylesheet"
     />
+    <link rel="stylesheet" href="./css/main.css" />
+    <title>Моя сторінка</title>
   </head>
   <body>
     <!-- Header section-->
@@ -69,111 +60,6 @@
             <use href="./images/icons.svg#icon-stics-icon"></use>
           </svg>
         </button>
-
-        <div data-menu class="mobile-menu" id="mobile-menu">
-          <div class="mobile-menu-container container">
-            <button class="close-button" data-menu-close type="button">
-              <svg class="close-icon" width="8" height="8">
-                <use href="./images/icons.svg#icon-close-black-18dp-2-1"></use>
-              </svg>
-            </button>
-            <nav class="nav-menu-mobile">
-              <ul class="nav-list-mobile">
-                <li class="nav-item-mobile">
-                  <a class="nav-link-mobile active" href="./index.html"
-                    >Studio</a
-                  >
-                </li>
-                <li class="nav-item-mobile">
-                  <a class="nav-link-mobile" href="">Portfolio</a>
-                </li>
-                <li class="nav-item-mobile">
-                  <a class="nav-link-mobile" href="">Contacts</a>
-                </li>
-              </ul>
-            </nav>
-
-            <address class="contacts-mobile">
-              <ul class="contacts-list-mobile">
-                <li class="contacts-item-mobile">
-                  <a
-                    class="contacts-link-mobile active"
-                    href="tel:+110001111111"
-                    >+11 (000) 111-11-11</a
-                  >
-                </li>
-
-                <li class="contacts-item-mobile">
-                  <a
-                    class="contacts-link-mobile"
-                    href="mailto:info@devstudio.com"
-                    >info@devstudio.com</a
-                  >
-                </li>
-              </ul>
-            </address>
-            <div class="social-media-container-mobile">
-              <ul class="social-media-list-mobile">
-                <li class="social-media-logo-list-item-mobile">
-                  <a
-                    class="social-media-link-mobile"
-                    href="https://www.instagram.com"
-                  >
-                    <svg
-                      class="social-media-logo-mobile"
-                      width="24"
-                      height="24"
-                    >
-                      <use href="./images/icons.svg#icon-instagram-2"></use>
-                    </svg>
-                  </a>
-                </li>
-                <li class="social-media-logo-list-item-mobile">
-                  <a
-                    class="social-media-link-mobile"
-                    href="//x.com/i/flow/login?input_flow_data=%7B%22requested_variant%22%3A%22eyJteCI6IjIifQ%3D%3D%22%7D"
-                  >
-                    <svg
-                      class="social-media-logo-mobile"
-                      width="24"
-                      height="24"
-                    >
-                      <use href="./images/icons.svg#icon-twitter-1"></use>
-                    </svg>
-                  </a>
-                </li>
-                <li class="social-media-logo-list-item-mobile">
-                  <a
-                    class="social-media-link-mobile"
-                    href="https://www.facebook.com/login/"
-                  >
-                    <svg
-                      class="social-media-logo-mobile"
-                      width="24"
-                      height="24"
-                    >
-                      <use href="./images/icons.svg#icon-facebook-1"></use>
-                    </svg>
-                  </a>
-                </li>
-                <li class="social-media-logo-list-item-mobile">
-                  <a
-                    class="social-media-link-mobile"
-                    href="https://www.linkedin.com/login"
-                  >
-                    <svg
-                      class="social-media-logo-mobile"
-                      width="24"
-                      height="24"
-                    >
-                      <use href="./images/icons.svg#icon-linkedin-1"></use>
-                    </svg>
-                  </a>
-                </li>
-              </ul>
-            </div>
-          </div>
-        </div>
       </div>
     </header>
     <main>
@@ -720,6 +606,90 @@
         </div>
       </div>
     </footer>
+
+    <!-- Mobile Menu -->
+    <div data-menu class="mobile-menu" id="mobile-menu">
+      <div class="mobile-menu-container container">
+        <button class="close-button" data-menu-close type="button">
+          <svg class="close-icon" width="8" height="8">
+            <use href="./images/icons.svg#icon-close-black-18dp-2-1"></use>
+          </svg>
+        </button>
+        <nav class="nav-menu-mobile">
+          <ul class="nav-list-mobile">
+            <li class="nav-item-mobile">
+              <a class="nav-link-mobile active" href="./index.html">Studio</a>
+            </li>
+            <li class="nav-item-mobile">
+              <a class="nav-link-mobile" href="">Portfolio</a>
+            </li>
+            <li class="nav-item-mobile">
+              <a class="nav-link-mobile" href="">Contacts</a>
+            </li>
+          </ul>
+        </nav>
+
+        <address class="contacts-mobile">
+          <ul class="contacts-list-mobile">
+            <li class="contacts-item-mobile">
+              <a class="contacts-link-mobile active" href="tel:+110001111111"
+                >+11 (000) 111-11-11</a
+              >
+            </li>
+
+            <li class="contacts-item-mobile">
+              <a class="contacts-link-mobile" href="mailto:info@devstudio.com"
+                >info@devstudio.com</a
+              >
+            </li>
+          </ul>
+        </address>
+        <div class="social-media-container-mobile">
+          <ul class="social-media-list-mobile">
+            <li class="social-media-logo-list-item-mobile">
+              <a
+                class="social-media-link-mobile"
+                href="https://www.instagram.com"
+              >
+                <svg class="social-media-logo-mobile" width="24" height="24">
+                  <use href="./images/icons.svg#icon-instagram-2"></use>
+                </svg>
+              </a>
+            </li>
+            <li class="social-media-logo-list-item-mobile">
+              <a
+                class="social-media-link-mobile"
+                href="//x.com/i/flow/login?input_flow_data=%7B%22requested_variant%22%3A%22eyJteCI6IjIifQ%3D%3D%22%7D"
+              >
+                <svg class="social-media-logo-mobile" width="24" height="24">
+                  <use href="./images/icons.svg#icon-twitter-1"></use>
+                </svg>
+              </a>
+            </li>
+            <li class="social-media-logo-list-item-mobile">
+              <a
+                class="social-media-link-mobile"
+                href="https://www.facebook.com/login/"
+              >
+                <svg class="social-media-logo-mobile" width="24" height="24">
+                  <use href="./images/icons.svg#icon-facebook-1"></use>
+                </svg>
+              </a>
+            </li>
+            <li class="social-media-logo-list-item-mobile">
+              <a
+                class="social-media-link-mobile"
+                href="https://www.linkedin.com/login"
+              >
+                <svg class="social-media-logo-mobile" width="24" height="24">
+                  <use href="./images/icons.svg#icon-linkedin-1"></use>
+                </svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
 
     <!-- Modal window section -->
     <div data-modal class="backdrop" id="modal">
