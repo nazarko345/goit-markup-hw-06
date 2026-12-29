@@ -56,6 +56,13 @@
   color: #434455;
 }
 
+.portfolio-widget img,
+.img-picture-portfolio {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
 @media screen and (min-width: 768px) {
   .portfolio-list {
     display: flex;

@@ -233,7 +233,7 @@ input[type="checkbox"]:checked + .agreement-label > .checkbox-form {
 
 @media (min-width: 768px) and (max-width: 1157px) {
   .modal {
-    min-width: 408px;
+    width: 408px;
     padding-left: 24px;
     padding-right: 24px;
   }
@@ -241,7 +241,7 @@ input[type="checkbox"]:checked + .agreement-label > .checkbox-form {
 
 @media screen and (min-width: 1158px) {
   .modal {
-    min-width: 408px;
+    width: 408px;
     padding-left: 24px;
     padding-right: 24px;
   }

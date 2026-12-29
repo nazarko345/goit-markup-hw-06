@@ -78,6 +78,10 @@
   fill: #fff;
 }
 
+.subscribe-container {
+  width: 100%;
+}
+
 .subscribe-title {
   font-weight: 500;
   font-size: 16px;
@@ -90,13 +94,15 @@
 
 .form-subscribe {
   display: flex;
-  align-items: center;
+  align-items: stretch;
   justify-content: center;
   flex-direction: column;
   gap: 16px;
+  width: 100%;
 }
 
 .label-wrapper {
+  width: 100%;
   border: 1px solid #8e8f99;
   border-radius: 4px;
   color: #fff;
@@ -107,6 +113,7 @@
 }
 
 .email-input {
+  display: block;
   box-sizing: border-box;
   width: 100%;
   height: 40px;
@@ -151,7 +158,8 @@
     flex-wrap: wrap;
     gap: 0;
     justify-content: flex-start;
-    padding-left: 108px;
+    padding-left: 0;
+    padding-right: 0;
   }
 
   .footer-logo {
@@ -213,8 +221,7 @@
   }
 
   .social-media-container {
-    margin-right: 80px;
-    margin-bottom: 0;
+    margin-right: 24px;
   }
 
   .main-footer-container {
