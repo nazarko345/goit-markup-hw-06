@@ -107,7 +107,8 @@
 }
 
 .email-input {
-  width: 288px;
+  box-sizing: border-box;
+  width: 100%;
   height: 40px;
   padding: 8px 0 8px 16px;
   background-color: transparent;
@@ -184,6 +185,7 @@
   .form-subscribe {
     display: flex;
     flex-direction: row;
+    gap: 24px;
   }
 
   .email-input {
@@ -229,6 +231,7 @@
 
   .form-subscribe {
     flex-direction: row;
+    gap: 24px;
   }
 
   .email-input {
